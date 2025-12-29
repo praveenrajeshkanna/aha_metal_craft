@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Furniture — AHA Metal Craft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Live Animated Background - Matching brand style */
+        @keyframes gradient-flow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .live-bg {
+            background: linear-gradient(-45deg, #0f172a, #1e3a8a, #0ea5e9, #0284c7);
+            background-size: 400% 400%;
+            animation: gradient-flow 15s ease infinite;
+            min-height: 100vh;
+        }
+
+        /* Glassmorphism Effect */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Image hover effect */
+        .zoom-container {
+            overflow: hidden;
+        }
+        .zoom-container img {
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .zoom-container:hover img {
+            transform: scale(1.1);
+        }
+
+        #aha-chatbot-messages::-webkit-scrollbar { width: 4px; }
+        #aha-chatbot-messages::-webkit-scrollbar-thumb { background: #0ea5e9; border-radius: 10px; }
+    </style>
+</head>
+<body class="live-bg text-slate-900 antialiased">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <img src="images/IMG-20231110-WA0013 (1).jpg" alt="AHA" class="h-10 w-10 object-cover rounded-full border-2 border-blue-500" />
+                <span class="text-xl font-black text-slate-900 tracking-tighter uppercase">AHA Metal Craft</span>
+            </div>
+            <div class="flex items-center gap-5 md:gap-8">
+                <a href="index.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Home</a>
+                <a href="about-us.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">About Us</a>
+                <a href="quote.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Get Quote</a>
+                <a href="founder.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Founder</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-16 md:py-24 text-center px-6">
+        <div class="container mx-auto">
+            <h2 class="text-4xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">SS Furniture</h2>
+            <p class="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+                Luxury meets durability. Custom-crafted stainless steel furniture designed to elevate your home and office interiors.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 md:px-6 pb-20 space-y-12">
+        
+        <section>
+            <h3 class="text-2xl md:text-3xl font-black text-white mb-8 text-center uppercase tracking-widest">The Artisan Collection</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl zoom-container">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/FURNITURE/IMG-20251225-WA0054.jpg" alt="Dining Table" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900">Dining Table Set</h4>
+                        <p class="text-slate-500 text-sm mt-2">Mirror-finish SS frame with ergonomic chair designs for modern homes.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl zoom-container">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/FURNITURE/IMG-20251225-WA0051.jpg" alt="SS Cot" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900">Royal SS Cot</h4>
+                        <p class="text-slate-500 text-sm mt-2">Termite-proof, lifelong durable stainless steel designer bed frames.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl zoom-container">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/FURNITURE/IMG-20251225-WA0052.jpg" alt="Designer Cot" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900">Luxury Designer Cot</h4>
+                        <p class="text-slate-500 text-sm mt-2">Intricate metal artistry combined with maximum structural strength.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl zoom-container lg:col-start-2">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/FURNITURE/IMG-20251225-WA0055.jpg" alt="Office Desk" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900">Executive Office Desk</h4>
+                        <p class="text-slate-500 text-sm mt-2">Sleek, professional-grade steel desks for corporate or home offices.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="glass-card p-8 md:p-12 rounded-[2.5rem] shadow-2xl">
+            <h3 class="text-2xl md:text-3xl font-black text-slate-900 mb-8">The AHA Advantage</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg font-bold">✓</div>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Corrosion Free</h5>
+                        <p class="text-sm text-slate-500">Constructed with high-grade SS 304 that never rusts or loses its shine.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg font-bold">✓</div>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Easy Maintenance</h5>
+                        <p class="text-sm text-slate-500">Wipe clean surfaces that remain hygienic and look brand new for decades.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg font-bold">✓</div>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Custom Dimensions</h5>
+                        <p class="text-sm text-slate-500">Tailored to fit your specific room sizes and ergonomic requirements.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg font-bold">✓</div>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Termite Proof</h5>
+                        <p class="text-sm text-slate-500">Unlike wood, SS furniture provides a permanent solution to pest issues.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="bg-slate-900 p-10 rounded-[2.5rem] text-center text-white shadow-2xl border border-white/10">
+            <h3 class="text-3xl font-black mb-4 uppercase tracking-tighter">Bring Home the Best</h3>
+            <p class="text-slate-400 mb-8 max-w-xl mx-auto">Talk to our experts about your dream furniture project today.</p>
+            <a href="quote.html" class="inline-block bg-blue-600 text-white px-12 py-4 rounded-full font-black uppercase tracking-widest hover:bg-blue-700 transition shadow-xl">Get Free Quote</a>
+        </div>
+    </main>
+
+    <footer class="bg-white/10 backdrop-blur-lg border-t border-white/20 py-12 px-6">
+        <div class="container mx-auto text-center">
+            <h4 class="text-white font-black text-2xl mb-2">AHA METAL CRAFT</h4>
+            <div class="h-px bg-white/20 w-24 mx-auto mb-6"></div>
+            <p class="text-white font-mono text-sm tracking-widest uppercase">CEO: MR. S. RAJESH KANNA | +91 98433 72548</p>
+        </div>
+    </footer>
+
+    <button id="aha-chatbot-btn" class="fixed bottom-6 right-6 w-14 h-14 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center text-2xl z-[9999] hover:scale-110 transition">🤖</button>
+    <div id="aha-chatbot-window" class="fixed bottom-[90px] right-6 w-[340px] max-w-[90vw] h-[450px] bg-white rounded-3xl shadow-2xl z-[10000] hidden flex-col overflow-hidden">
+        <div class="bg-blue-600 text-white p-4 font-bold flex justify-between items-center">
+            <span>AHA Furniture Expert</span>
+            <button id="aha-chatbot-close" class="text-2xl">&times;</button>
+        </div>
+        <div id="aha-chatbot-messages" class="flex-1 p-4 overflow-y-auto bg-slate-50 text-sm space-y-4">
+            <div class="bg-blue-100 text-blue-800 p-3 rounded-2xl rounded-tl-none">
+                Welcome! Are you interested in custom <b>SS Dining Tables or Cots</b>?
+            </div>
+        </div>
+        <form id="aha-chatbot-input" class="flex border-t">
+            <input type="text" placeholder="Type your query..." class="flex-1 p-4 outline-none" required>
+            <button type="submit" class="bg-blue-600 text-white px-6 font-bold">SEND</button>
+        </form>
+    </div>
+
+    <script>
+        const btn = document.getElementById('aha-chatbot-btn');
+        const win = document.getElementById('aha-chatbot-window');
+        const close = document.getElementById('aha-chatbot-close');
+        const form = document.getElementById('aha-chatbot-input');
+        const messages = document.getElementById('aha-chatbot-messages');
+
+        btn.onclick = () => win.classList.toggle('hidden');
+        close.onclick = () => win.classList.add('hidden');
+
+        form.onsubmit = (e) => {
+            e.preventDefault();
+            const input = e.target.querySelector('input');
+            const userMsg = input.value;
+            messages.innerHTML += `<div class="flex justify-end"><div class="bg-slate-800 text-white p-3 rounded-2xl rounded-tr-none max-w-[80%]">${userMsg}</div></div>`;
+            input.value = '';
+            setTimeout(() => {
+                let reply = "Our SS furniture is custom-made. Please share your required dimensions for a price estimate.";
+                if(userMsg.toLowerCase().includes('cot')) reply = "We have several luxury cot designs. They are rust-proof and last for a lifetime.";
+                messages.innerHTML += `<div class="bg-blue-100 text-blue-800 p-3 rounded-2xl rounded-tl-none max-w-[80%]"><b>AHA:</b> ${reply}</div>`;
+                messages.scrollTop = messages.scrollHeight;
+            }, 700);
+        };
+    </script>
+</body>
+</html>

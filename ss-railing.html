@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>SS Railings — AHA Metal Craft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Live Animated Background - Matching your brand style */
+        @keyframes gradient-flow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .live-bg {
+            background: linear-gradient(-45deg, #0f172a, #1e3a8a, #0ea5e9, #0284c7);
+            background-size: 400% 400%;
+            animation: gradient-flow 15s ease infinite;
+            min-height: 100vh;
+        }
+
+        /* Glassmorphism Effect */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Image hover effect */
+        .zoom-img {
+            transition: transform 0.5s ease;
+        }
+        .zoom-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Chatbot Custom Window */
+        #aha-chatbot-window {
+            position: fixed; bottom: 85px; right: 20px;
+            width: 320px; max-width: 90vw; height: 450px;
+            background: #fff; border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            z-index: 10000; display: none; flex-direction: column; overflow: hidden;
+        }
+    </style>
+</head>
+<body class="live-bg text-slate-900 antialiased">
+    
+    <nav class="bg-white/95 backdrop-blur-md shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <img src="images/IMG-20231110-WA0013 (1).jpg" alt="AHA" class="h-10 w-10 object-cover rounded-full border-2 border-blue-500" />
+                <span class="text-xl font-black text-slate-900 tracking-tighter uppercase">AHA METAL CRAFT</span>
+            </div>
+            <div class="flex items-center gap-5 md:gap-8">
+                <a href="index.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Home</a>
+                <a href="about-us.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">About Us</a>
+                <a href="quote.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Get Quote</a>
+                <a href="founder.html" class="text-xs font-bold text-slate-500 hover:text-blue-600 uppercase">Founder</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-12 md:py-20 text-center px-6">
+        <div class="container mx-auto">
+            <h2 class="text-4xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">SS Railings</h2>
+            <p class="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed">
+                Premium stainless steel hand railings and balcony rails built for royal looks and lifelong safety.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 md:px-6 pb-20 space-y-12">
+        
+        <section>
+            <h3 class="text-2xl md:text-3xl font-black text-white mb-8 text-center uppercase tracking-widest">Our Signature Designs</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl group">
+                    <div class="overflow-hidden h-64">
+                        <img src="images/balacony nad handriling/IMG-20251225-WA0035.jpg" alt="Modern Glass" class="w-full h-full object-cover zoom-img" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900 mb-2">Modern Glass Railing</h4>
+                        <p class="text-slate-500 text-sm">Contemporary design using high-grade SS brackets and tempered glass panels.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl group">
+                    <div class="overflow-hidden h-64">
+                        <img src="images/balacony nad handriling/IMG-20251225-WA0036.jpg" alt="Wire Design" class="w-full h-full object-cover zoom-img" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900 mb-2">Horizontal Wire Design</h4>
+                        <p class="text-slate-500 text-sm">Minimalist and sleek horizontal infill pattern for a spacious feel.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] overflow-hidden shadow-2xl group">
+                    <div class="overflow-hidden h-64">
+                        <img src="images/balacony nad handriling/IMG-20251225-WA0038.jpg" alt="Vertical Rod" class="w-full h-full object-cover zoom-img" />
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-black text-xl text-slate-900 mb-2">Vertical Rod Design</h4>
+                        <p class="text-slate-500 text-sm">The classic "Royal" vertical pattern, providing maximum safety and durability.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="glass-card p-8 md:p-12 rounded-[2.5rem] shadow-2xl">
+            <h3 class="text-2xl md:text-3xl font-black text-slate-900 mb-8">Why Choose AHA Railings?</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <span class="text-blue-600 text-2xl font-bold">✓</span>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Premium Materials</h5>
+                        <p class="text-sm text-slate-500">We strictly use SS 304 and 316 Grade Steel for rust-free performance.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <span class="text-blue-600 text-2xl font-bold">✓</span>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Laser Precision</h5>
+                        <p class="text-sm text-slate-500">Perfectly measured fittings that align exactly with your home's layout.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <span class="text-blue-600 text-2xl font-bold">✓</span>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Seamless Welding</h5>
+                        <p class="text-sm text-slate-500">Expert TIG welding ensures smooth, invisible joints and mirror finish.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-blue-50/50 rounded-2xl">
+                    <span class="text-blue-600 text-2xl font-bold">✓</span>
+                    <div>
+                        <h5 class="font-bold text-slate-900">Weather Proof</h5>
+                        <p class="text-sm text-slate-500">Specifically treated to withstand heat and humidity without losing shine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="flex flex-col md:flex-row gap-4 justify-center items-center py-6">
+            <a href="ss-railing-2.html" class="w-full md:w-auto bg-slate-900 text-white px-12 py-4 rounded-full font-black text-center shadow-xl hover:bg-black transition transform active:scale-95 uppercase tracking-widest text-sm">Explore More Designs →</a>
+            <a href="quote.html" class="w-full md:w-auto bg-blue-600 text-white px-12 py-4 rounded-full font-black text-center shadow-xl hover:bg-blue-700 transition transform active:scale-95 uppercase tracking-widest text-sm">Get Free Quote</a>
+        </div>
+
+    </main>
+
+    <footer class="bg-white/10 backdrop-blur-lg border-t border-white/20 py-12 px-6">
+        <div class="container mx-auto text-center">
+            <h4 class="text-white font-black text-2xl mb-2">AHA METAL CRAFT</h4>
+            <p class="text-blue-200 text-sm mb-6">Sirkali Main Road, Mayiladuthurai</p>
+            <div class="h-px bg-white/20 w-24 mx-auto mb-6"></div>
+            <p class="text-white font-mono text-sm tracking-widest uppercase">CEO: MR. S. RAJESH KANNA | +91 98433 72548</p>
+        </div>
+    </footer>
+
+    <button id="aha-chatbot-btn" class="fixed bottom-6 right-6 w-14 h-14 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center text-2xl z-[9999]">🤖</button>
+    <div id="aha-chatbot-window">
+        <div class="bg-blue-600 text-white p-4 font-bold flex justify-between items-center">
+            <span>AHA AI Assistant</span>
+            <button id="aha-chatbot-close">×</button>
+        </div>
+        <div id="aha-chatbot-messages" class="flex-1 p-4 overflow-y-auto bg-slate-50 text-sm space-y-4">
+            <div class="bg-blue-100 text-blue-800 p-3 rounded-2xl rounded-tl-none">
+                Hello! Looking for a custom <b>SS Railing</b> quote?
+            </div>
+        </div>
+        <form id="aha-chatbot-input" class="flex border-t">
+            <input type="text" placeholder="Type here..." class="flex-1 p-3 outline-none" required>
+            <button type="submit" class="bg-blue-600 text-white px-4">SEND</button>
+        </form>
+    </div>
+
+    <script>
+        const btn = document.getElementById('aha-chatbot-btn');
+        const win = document.getElementById('aha-chatbot-window');
+        const close = document.getElementById('aha-chatbot-close');
+        btn.onclick = () => win.style.display = (win.style.display === 'flex' ? 'none' : 'flex');
+        close.onclick = () => win.style.display = 'none';
+    </script>
+</body>
+</html>

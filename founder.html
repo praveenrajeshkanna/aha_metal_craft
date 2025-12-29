@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Founder & CEO — AHA Metal Craft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Live animated background - Synced with Home and Gallery */
+        @keyframes shift { 0%{ background-position:0% 50% } 50%{ background-position:100% 50% } 100%{ background-position:0% 50% } }
+        
+        .founder-hero { 
+            position: relative; 
+            min-height: 75vh; 
+            overflow: hidden; 
+            display:flex; 
+            align-items:center; 
+            background: linear-gradient(120deg,#0f172a 10%,#0ea5e9 55%, #60a5fa 100%); 
+            background-size:200% 200%; 
+            animation:shift 14s ease infinite;
+        }
+
+        .founder-hero .overlay { 
+            position:absolute; 
+            inset:0; 
+            background: linear-gradient(180deg, rgba(2,6,23,0.7), rgba(2,6,23,0.3)); 
+        }
+        
+        .founder-card { position:relative; z-index:10; display:flex; flex-direction: column-reverse; gap:2.5rem; }
+        @media(min-width:768px){ .founder-card { display: grid; grid-template-columns: 1fr 400px; align-items: center; } }
+        
+        .founder-photo { 
+            width:100%; 
+            height:380px; 
+            object-fit:cover; 
+            border-radius:24px; 
+            border: 1px solid rgba(255,255,255,0.2); 
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            transition: transform 0.5s ease;
+        }
+        .founder-photo:hover { transform: scale(1.02); }
+
+        .name-big { font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1; font-weight:900; letter-spacing: -0.02em; }
+        
+        .contact-pill { 
+            display:inline-flex; 
+            align-items: center;
+            background:rgba(255,255,255,0.1); 
+            backdrop-filter: blur(8px);
+            color:#fff; 
+            padding: 0.75rem 1.5rem; 
+            border-radius:999px; 
+            border: 1px solid rgba(255,255,255,0.2);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        /* Float animation for the quote */
+        @keyframes floatQuote {
+            0%, 100% { opacity: 0.6; transform: translateY(0); }
+            50% { opacity: 1; transform: translateY(-5px); }
+        }
+        .quote-anim { animation: floatQuote 4s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-sm p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="images/IMG-20231110-WA0013 (1).jpg" alt="AHA" class="h-10 w-10 object-cover rounded-full border-2 border-sky-500" />
+                <span class="text-xl font-black text-slate-900 tracking-tighter">AHA METAL CRAFT</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="index.html" class="hidden sm:block text-xs font-bold text-slate-500 hover:text-sky-600 uppercase tracking-widest">Home</a>
+                <a href="about-us.html" class="hidden sm:block text-xs font-bold text-slate-500 hover:text-sky-600 uppercase tracking-widest">About</a>
+                <a href="founder.html" class="text-xs font-black text-sky-600 uppercase tracking-widest border-b-2 border-sky-600">Founder</a>
+                <a href="quote.html" class="bg-sky-600 text-white px-5 py-2 rounded-full text-xs font-black uppercase shadow-lg">Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="founder-hero text-white py-16 md:py-24">
+        <div class="overlay"></div>
+        <div class="container mx-auto px-6">
+            <div class="founder-card">
+                <div>
+                    <span class="inline-block bg-sky-500/20 text-sky-300 px-4 py-1 rounded-full text-xs font-black uppercase tracking-[0.2em] mb-4">Leadership</span>
+                    <h2 class="name-big text-white">Mr. S. Rajesh Kanna</h2>
+                    <p class="text-xl md:text-2xl text-sky-400 mt-2 font-bold italic opacity-90">"Royal look, affordable price"</p>
+
+                    <div class="mt-8 space-y-6 text-slate-200 leading-relaxed text-lg max-w-xl">
+                        <p>
+                            With a vision to redefine metal fabrication in Mayiladuthurai, Mr. S. Rajesh Kanna established AHA Metal Craft as a center for excellence in stainless steel artistry.
+                        </p>
+                        <p>
+                            Under his leadership, the workshop has successfully completed hundreds of projects, ranging from residential balcony glass railings to industrial-grade safety shutters.
+                        </p>
+                    </div>
+
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <a href="tel:9843372548" class="contact-pill hover:bg-white hover:text-slate-900 transition-all duration-300 group">
+                             <span class="mr-2 group-hover:scale-110 transition">📞</span> +91 98433 72548
+                        </a>
+                        <a href="https://wa.me/919843372548" target="_blank" class="contact-pill hover:bg-green-500 border-green-500/30 transition-all duration-300 group">
+                             <span class="mr-2 group-hover:rotate-12 transition">💬</span> WhatsApp Chat
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <img src="image\1766669543917 (1).jpg" alt="Mr. S. Rajesh Kanna" class="founder-photo">
+                    <div class="absolute -bottom-6 -right-6 bg-sky-600 p-6 rounded-2xl hidden md:block shadow-2xl border border-white/10">
+                        <p class="text-xs uppercase font-black tracking-widest opacity-70">Experience</p>
+                        <p class="text-2xl font-black">20+ Years</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 -mt-10 relative z-20 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl border border-slate-100">
+                <div class="text-3xl mb-4">📐</div>
+                <h3 class="font-black text-slate-900 uppercase tracking-tight mb-2">Precision Design</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Every railing and gate is measured to the millimeter, ensuring a perfect fit and long-term durability.</p>
+            </div>
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl border border-slate-100">
+                <div class="text-3xl mb-4">💎</div>
+                <h3 class="font-black text-slate-900 uppercase tracking-tight mb-2">Premium Quality</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">We use only high-grade SS 304 and 316 materials, guaranteeing a rust-free, royal finish for years.</p>
+            </div>
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl border border-slate-100">
+                <div class="text-3xl mb-4">🤝</div>
+                <h3 class="font-black text-slate-900 uppercase tracking-tight mb-2">Direct Service</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Deal directly with the founder for project consultations, avoiding middleman costs and delays.</p>
+            </div>
+        </div>
+
+        <section class="mt-20 bg-slate-900 rounded-[3rem] p-10 md:p-16 text-center text-white overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-sky-600/20 blur-[100px] rounded-full"></div>
+            <h3 class="text-3xl md:text-5xl font-black mb-6 relative z-10">Have a specific design in mind?</h3>
+            <p class="text-slate-400 mb-10 max-w-xl mx-auto relative z-10">Send your reference images or drawings directly to Mr. Rajesh for a custom quote.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
+                <a href="quote.html" class="bg-sky-600 hover:bg-sky-500 px-12 py-4 rounded-full font-black uppercase tracking-widest transition shadow-lg">Send Inquiry</a>
+                <a href="tel:9843372548" class="bg-white text-slate-900 px-12 py-4 rounded-full font-black uppercase tracking-widest transition">Call Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-50 py-12 px-6 border-t border-slate-200">
+        <div class="container mx-auto text-center">
+            <p class="text-lg font-black text-slate-900 tracking-tighter">AHA METAL CRAFT</p>
+            <p class="text-slate-500 text-sm mt-2">Sirkali Main Road, Mayiladuthurai, Tamil Nadu</p>
+            <p class="text-[10px] text-slate-400 uppercase tracking-[0.3em] mt-8">© 2025 All Rights Reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
